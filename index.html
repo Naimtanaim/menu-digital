@@ -1,212 +1,1244 @@
+?variant="standard" title="Kode Lengkap HTML Toko Zizan" id="73182"}
+```html
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#151515">
 <title>Toko Zizan | Menu Sarapan</title>
+
 <style>
-:root{--red:#d71920;--yellow:#ffc928;--ink:#171717;--cream:#faf7f2;--green:#0ca653}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:#211d1b;font-family:Arial,Helvetica,sans-serif}
+:root{
+--red:#d71920;
+--yellow:#ffc928;
+--ink:#171717;
+--cream:#faf7f2;
+--green:#0ca653;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:var(--cream);
+color:#211d1b;
+font-family:Arial,Helvetica,sans-serif
+}
+
 .wrap{max-width:1200px;margin:auto}
-.hero{background:linear-gradient(100deg,rgba(0,0,0,.95),rgba(0,0,0,.70)),url('images/banner-mie.jpg') center/cover;color:#fff;padding:34px 20px;border-bottom:5px solid var(--yellow)}
-.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:220px}
-.brand{color:var(--yellow);font-weight:900;font-size:clamp(38px,5vw,64px);margin:0;letter-spacing:-2px}
-.tagline{font-size:clamp(18px,2.4vw,27px);font-weight:bold;margin:2px 0 12px}
-.hero p{line-height:1.6;color:#eee;max-width:540px}
-.badge{display:inline-block;background:var(--yellow);color:#1b1300;padding:10px 16px;border-radius:24px;font-weight:bold;font-size:13px}.cart-link{display:inline-flex;gap:8px;align-items:center;margin-top:12px;background:var(--green);color:#fff;padding:11px 15px;border-radius:12px;text-decoration:none;font-weight:bold}.cart-link span{background:#fff;color:#171717;border-radius:20px;padding:4px 8px}.cart-page{max-width:850px;margin:auto}.back-link{display:inline-block;margin-bottom:16px;background:#171717;color:#ffc928;padding:11px 14px;border-radius:10px;text-decoration:none;font-weight:bold}.checkout-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.continue-btn{background:#eee5dc;color:#222;border-radius:12px;padding:14px;text-align:center;text-decoration:none;font-weight:bold}.checkout-btn{background:var(--green);color:white;border-radius:12px;padding:14px;font-weight:bold}
-.hero-photo{width:100%;height:220px;object-fit:cover;border-radius:22px;border:2px solid #ffffff55;box-shadow:0 12px 28px #0008}
-main{padding:26px 18px 45px}.heading{margin-bottom:17px}.heading h2{font-size:30px;margin:0}.heading p{margin:6px 0;color:#666}
-.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.95fr);gap:20px;align-items:start}
-.category-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 16px}.category-btn{background:#fff;border:1px solid #e5d8ce;color:#3a2b25;border-radius:24px;padding:10px 16px}.category-btn.active{background:var(--red);color:#fff;border-color:var(--red)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.card{background:#fff;border:1px solid #e9e4de;border-radius:16px;overflow:hidden;box-shadow:0 5px 16px #321b0d0c}
-.food-photo{width:100%;height:165px;object-fit:cover;display:block;background:#ead7b8}
-.details{padding:13px}.details h3{margin:0 0 6px;font-size:16px}.desc{font-size:13px;color:#686868;line-height:1.45;min-height:37px;margin:0 0 10px}
-.bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.price{font-size:19px;font-weight:900;color:var(--red)}
-button{cursor:pointer;font:inherit;font-weight:bold;border:0}.add{background:var(--red);color:#fff;border-radius:10px;padding:10px 12px}
-.panel{background:#fff;border:1px solid #e8e4df;border-radius:17px;padding:18px;box-shadow:0 5px 18px #321b0d0d;margin-bottom:15px}
-.panel h2{font-size:21px;margin:0 0 14px}.empty{background:#f7f6f4;border-radius:12px;padding:24px 12px;text-align:center;color:#777;line-height:1.5}
-.line{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid #eee}.line small{display:block;color:#777;margin-top:4px}
-.qty{display:flex;align-items:center;gap:8px}.qty button{width:29px;height:29px;border-radius:9px;background:#f2e9e4;font-size:18px}
-.total{display:flex;justify-content:space-between;gap:8px;font-size:19px;font-weight:900;margin:17px 0 3px;color:var(--red)}
-.form-panel{background:#fff9e8}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-label{display:block;font-size:13px;font-weight:bold;margin:13px 0 6px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d8d8d8;border-radius:10px;background:#fff;font:inherit;color:#222}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--yellow);border-color:transparent}
-.send{width:100%;background:var(--green);color:#fff;border-radius:12px;padding:16px;margin-top:18px;font-size:16px}
-.hint{font-size:12px;color:#666;line-height:1.6}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#fff0d2;border-radius:15px;margin-top:20px;padding:18px 10px;text-align:center}
-.features div{padding:8px;border-right:1px solid #e4c88d;font-size:13px;line-height:1.45}.features div:last-child{border:0}.features b{display:block;font-size:24px;margin-bottom:5px}
-footer{background:#111;color:#fff;text-align:center;padding:27px 15px;border-top:4px solid var(--yellow)}footer strong{display:block;color:var(--yellow);font-size:28px;margin-bottom:7px}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-inner{grid-template-columns:1fr .8fr}}
-@media(max-width:620px){.hero-inner{grid-template-columns:1fr}.hero-photo{height:180px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.food-photo{height:130px}.details{padding:11px}.details h3{font-size:15px}.price{font-size:17px}.add{padding:9px 10px}.fields{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.features div:nth-child(2){border-right:0}.features div:nth-child(3){border-top:1px solid #e4c88d}}
-@media(max-width:360px){.grid{grid-template-columns:1fr}.food-photo{height:190px}}
+
+.hero{
+background:linear-gradient(100deg,rgba(0,0,0,.95),rgba(0,0,0,.70)),url('images/banner-mie.jpg') center/cover;
+color:#fff;
+padding:34px 20px;
+border-bottom:5px solid var(--yellow)
+}
+
+.hero-inner{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:20px;
+align-items:center;
+min-height:220px
+}
+
+.brand{
+color:var(--yellow);
+font-weight:900;
+font-size:clamp(38px,5vw,64px);
+margin:0;
+letter-spacing:-2px
+}
+
+.tagline{
+font-size:clamp(18px,2.4vw,27px);
+font-weight:bold;
+margin:2px 0 12px
+}
+
+.hero p{
+line-height:1.6;
+color:#eee;
+max-width:540px
+}
+
+.badge{
+display:inline-block;
+background:var(--yellow);
+color:#1b1300;
+padding:10px 16px;
+border-radius:24px;
+font-weight:bold;
+font-size:13px
+}
+
+.cart-link{
+display:inline-flex;
+gap:8px;
+align-items:center;
+margin-top:12px;
+background:var(--green);
+color:#fff;
+padding:11px 15px;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold
+}
+
+.cart-link span{
+background:#fff;
+color:#171717;
+border-radius:20px;
+padding:4px 8px
+}
+
+.hero-photo{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:22px;
+border:2px solid #ffffff55;
+box-shadow:0 12px 28px #0008
+}
+
+main{padding:26px 18px 45px}
+
+.heading{margin-bottom:17px}
+
+.heading h2{
+font-size:30px;
+margin:0
+}
+
+.heading p{
+margin:6px 0;
+color:#666
+}
+
+.layout{
+display:grid;
+grid-template-columns:minmax(0,1.65fr) minmax(300px,.95fr);
+gap:20px;
+align-items:start
+}
+
+.category-tabs{
+display:flex;
+gap:9px;
+flex-wrap:wrap;
+margin:0 0 16px
+}
+
+.category-btn{
+background:#fff;
+border:1px solid #e5d8ce;
+color:#3a2b25;
+border-radius:24px;
+padding:10px 16px
+}
+
+.category-btn.active{
+background:var(--red);
+color:#fff;
+border-color:var(--red)
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:14px
+}
+
+.card{
+background:#fff;
+border:1px solid #e9e4de;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 5px 16px #321b0d0c
+}
+
+.food-photo{
+width:100%;
+height:165px;
+object-fit:cover;
+display:block;
+background:#ead7b8
+}
+
+.details{padding:13px}
+
+.details h3{
+margin:0 0 6px;
+font-size:16px
+}
+
+.desc{
+font-size:13px;
+color:#686868;
+line-height:1.45;
+min-height:37px;
+margin:0 0 10px
+}
+
+.bottom{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:8px;
+flex-wrap:wrap
+}
+
+.price{
+font-size:19px;
+font-weight:900;
+color:var(--red)
+}
+
+button{
+cursor:pointer;
+font:inherit;
+font-weight:bold;
+border:0
+}
+
+.add{
+background:var(--red);
+color:#fff;
+border-radius:10px;
+padding:10px 12px
+}
+
+.panel{
+background:#fff;
+border:1px solid #e8e4df;
+border-radius:17px;
+padding:18px;
+box-shadow:0 5px 18px #321b0d0d;
+margin-bottom:15px
+}
+
+.panel h2{
+font-size:21px;
+margin:0 0 14px
+}
+
+.empty{
+background:#f7f6f4;
+border-radius:12px;
+padding:24px 12px;
+text-align:center;
+color:#777;
+line-height:1.5
+}
+
+.line{
+display:grid;
+grid-template-columns:1fr auto;
+gap:8px;
+align-items:center;
+padding:12px 0;
+border-bottom:1px solid #eee
+}
+
+.line small{
+display:block;
+color:#777;
+margin-top:4px
+}
+
+.qty{
+display:flex;
+align-items:center;
+gap:8px
+}
+
+.qty button{
+width:29px;
+height:29px;
+border-radius:9px;
+background:#f2e9e4;
+font-size:18px
+}
+
+.summary{
+margin-top:15px;
+background:#faf7f2;
+padding:14px;
+border-radius:12px
+}
+
+.summary-row{
+display:flex;
+justify-content:space-between;
+gap:10px;
+padding:7px 0;
+font-size:14px
+}
+
+.shipping{
+color:var(--green);
+font-weight:bold
+}
+
+.total{
+display:flex;
+justify-content:space-between;
+gap:8px;
+font-size:19px;
+font-weight:900;
+margin:12px 0 3px;
+padding-top:12px;
+border-top:1px dashed #bbb;
+color:var(--red)
+}
+
+.form-panel{background:#fff9e8}
+
+.fields{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:0 12px
+}
+
+label{
+display:block;
+font-size:13px;
+font-weight:bold;
+margin:13px 0 6px
+}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+border:1px solid #d8d8d8;
+border-radius:10px;
+background:#fff;
+font:inherit;
+color:#222
+}
+
+input:focus,select:focus,textarea:focus{
+outline:2px solid var(--yellow);
+border-color:transparent
+}
+
+.send{
+width:100%;
+background:var(--green);
+color:#fff;
+border-radius:12px;
+padding:16px;
+margin-top:18px;
+font-size:16px
+}
+
+.hint{
+font-size:12px;
+color:#666;
+line-height:1.6
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:8px;
+background:#fff0d2;
+border-radius:15px;
+margin-top:20px;
+padding:18px 10px;
+text-align:center
+}
+
+.features div{
+padding:8px;
+border-right:1px solid #e4c88d;
+font-size:13px;
+line-height:1.45
+}
+
+.features div:last-child{border:0}
+
+.features b{
+display:block;
+font-size:24px;
+margin-bottom:5px
+}
+
+footer{
+background:#111;
+color:#fff;
+text-align:center;
+padding:27px 15px;
+border-top:4px solid var(--yellow)
+}
+
+footer strong{
+display:block;
+color:var(--yellow);
+font-size:28px;
+margin-bottom:7px
+}
+
+.cart-page{
+max-width:850px;
+margin:auto
+}
+
+.back-link{
+display:inline-block;
+margin-bottom:16px;
+background:#171717;
+color:#ffc928;
+padding:11px 14px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold
+}
+
+.checkout-actions{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:18px
+}
+
+.continue-btn{
+background:#eee5dc;
+color:#222;
+border-radius:12px;
+padding:14px;
+text-align:center;
+text-decoration:none;
+font-weight:bold
+}
+
+.checkout-btn{
+background:var(--green);
+color:white;
+border-radius:12px;
+padding:14px;
+font-weight:bold
+}
+
+@media(max-width:900px){
+.layout{grid-template-columns:1fr}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero-inner{grid-template-columns:1fr .8fr}
+}
+
+@media(max-width:620px){
+.hero-inner{grid-template-columns:1fr}
+.hero-photo{height:180px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.food-photo{height:130px}
+.details{padding:11px}
+.details h3{font-size:15px}
+.price{font-size:17px}
+.add{padding:9px 10px}
+.fields{grid-template-columns:1fr}
+.features{grid-template-columns:repeat(2,1fr)}
+.features div:nth-child(2){border-right:0}
+.features div:nth-child(3){border-top:1px solid #e4c88d}
+}
+
+@media(max-width:360px){
+.grid{grid-template-columns:1fr}
+.food-photo{height:190px}
+}
 </style>
 </head>
+
 <body>
-<header class="hero"><div class="wrap hero-inner">
-  <div><h1 class="brand">Toko Zizan</h1><div class="tagline">Sarapan pagi, Harga Bersahabat</div>
-    <p>Pilih mie favoritmu, atur pesanan, lalu kirim langsung ke WhatsApp kami. Praktis dan mudah!</p>
-    <span class="badge">🔥 DIBUAT FRESH SAAT DIPESAN</span><br><a class="cart-link" href="index.html?page=cart">🛒 Keranjang <span id="topCount">0</span></a>
-  </div>
-  <img class="hero-photo" src="banner-mie.jpg" alt="Foto mie goreng dengan telur dan sayuran">
-</div></header>
+
+<header class="hero">
+<div class="wrap hero-inner">
+
+<div>
+<h1 class="brand">Toko Zizan</h1>
+
+<div class="tagline">Sarapan pagi, Harga Bersahabat</div>
+
+<p>
+Pilih mie favoritmu, atur pesanan, lalu kirim langsung ke WhatsApp kami.
+Praktis dan mudah!
+</p>
+
+<span class="badge">🔥 DIBUAT FRESH SAAT DIPESAN</span>
+
+<br>
+
+<a class="cart-link" href="index.html?page=cart">
+🛒 Keranjang <span id="topCount">0</span>
+</a>
+</div>
+
+<img class="hero-photo"
+src="banner-mie.jpg"
+alt="Foto mie goreng dengan telur dan sayuran">
+
+</div>
+</header>
+
 <main class="wrap">
-  <div class="heading"><h2>Menu Favorit 🍜</h2><p>Pilih menu dan tekan tombol tambah.</p></div>
-  <div class="layout">
-    <div>
-      <nav class="category-tabs" aria-label="Kategori menu"><button class="category-btn active" data-category="Semua" onclick="setCategory('Semua')">Semua</button><button class="category-btn" data-category="Mie" onclick="setCategory('Mie')">🍜 Mie</button><button class="category-btn" data-category="Minuman" onclick="setCategory('Minuman')">🥤 Minuman</button><button class="category-btn" data-category="Tambah" onclick="setCategory('Tambah')"> tambah</button></nav>
-      <div class="grid" id="menu"></div>
-      <section class="features">
-        <div><b>🥬</b>Bahan Pilihan<br>Berkualitas</div><div><b>👨‍🍳</b>Proses Cepat<br>& Higienis</div><div><b>🛡️</b>Harga<br>Bersahabat</div><div><b>💬</b>Pesan Mudah<br>Lewat WhatsApp</div>
-      </section>
-    </div>
-    <aside>
-      <section class="panel"><h2>🛒 Keranjang Pesanan <span id="count" style="float:right;color:var(--red)">0</span></h2>
-        <div id="cart"><div class="empty">Keranjang masih kosong.<br>Yuk, pilih menu favoritmu!</div></div>
-        <div class="total"><span>Total Pesanan</span><span id="total">Rp0</span></div>
-      </section>
-      <section class="panel form-panel"><h2>📋 Data Pemesan</h2>
-        <label for="nama">Nama pemesan *</label><input id="nama" placeholder="Masukkan nama kamu">
-        <label for="tipe">Metode pesanan *</label><select id="tipe"><option value="Ambil sendiri">Ambil sendiri</option><option value="Diantar">Diantar</option></select>
-        <label for="alamat">Alamat pengantaran</label><textarea id="alamat" rows="2" placeholder="Isi alamat jika memilih diantar"></textarea>
-        <div class="fields"><div><label for="pedas">Level pedas</label><select id="pedas"><option>Normal</option><option>Level 1</option><option>Level 2</option><option>Level 3</option><option>Level 4</option><option>Level 5</option></select></div>
-        <div><label for="catatan">Catatan tambahan</label><input id="catatan" placeholder="Contoh: tanpa daun bawang"></div></div>
-        <button class="send" onclick="sendOrder()">💬 Pesan Sekarang via WhatsApp</button>
-        <p class="hint">WhatsApp akan terbuka dengan rincian pesanan. Periksa lalu tekan Kirim untuk mengirim pesanan ke Toko Zizan.</p>
-      </section>
-    </aside>
-  </div>
+
+<div class="heading">
+<h2>Menu Favorit 🍜</h2>
+<p>Pilih menu dan tekan tombol tambah.</p>
+</div>
+
+<div class="layout">
+
+<div>
+
+<nav class="category-tabs" aria-label="Kategori menu">
+
+<button class="category-btn active"
+data-category="Semua"
+onclick="setCategory('Semua')">Semua</button>
+
+<button class="category-btn"
+data-category="Mie"
+onclick="setCategory('Mie')">🍜 Mie</button>
+
+<button class="category-btn"
+data-category="Minuman"
+onclick="setCategory('Minuman')">🥤 Minuman</button>
+
+<button class="category-btn"
+data-category="Tambah"
+onclick="setCategory('Tambah')">Tambah</button>
+
+</nav>
+
+<div class="grid" id="menu"></div>
+
+<section class="features">
+<div><b>🥬</b>Bahan Pilihan<br>Berkualitas</div>
+<div><b>👨‍🍳</b>Proses Cepat<br>& Higienis</div>
+<div><b>🛡️</b>Harga<br>Bersahabat</div>
+<div><b>💬</b>Pesan Mudah<br>Lewat WhatsApp</div>
+</section>
+
+</div>
+
+<aside>
+
+<section class="panel">
+
+<h2>🛒 Keranjang Pesanan
+<span id="count" style="float:right;color:var(--red)">0</span>
+</h2>
+
+<div id="cart"></div>
+
+<div class="summary">
+<div class="summary-row">
+<span>Subtotal</span>
+<b id="subtotal">Rp0</b>
+</div>
+
+<div class="summary-row shipping">
+<span>Ongkir</span>
+<b id="shipping">Rp0</b>
+</div>
+
+<div class="total">
+<span>Total Pesanan</span>
+<span id="total">Rp0</span>
+</div>
+</div>
+
+</section>
+
+<section class="panel form-panel">
+
+<h2>📋 Data Pemesan</h2>
+
+<label for="nama">Nama pemesan *</label>
+<input id="nama" placeholder="Masukkan nama kamu">
+
+<label for="tipe">Metode pesanan *</label>
+
+<select id="tipe">
+<option value="Ambil sendiri">Ambil sendiri</option>
+<option value="Diantar">Diantar (+ Rp2.000)</option>
+</select>
+
+<label for="alamat">Alamat pengantaran</label>
+
+<textarea id="alamat" rows="2"
+placeholder="Isi alamat jika memilih diantar"></textarea>
+
+<div class="fields">
+
+<div>
+<label for="pedas">Level pedas</label>
+
+<select id="pedas">
+<option>Normal</option>
+<option>Level 1</option>
+<option>Level 2</option>
+<option>Level 3</option>
+<option>Level 4</option>
+<option>Level 5</option>
+</select>
+</div>
+
+<div>
+<label for="catatan">Catatan tambahan</label>
+<input id="catatan" placeholder="Contoh: tanpa daun bawang">
+</div>
+
+</div>
+
+<button class="send" onclick="sendOrder()">
+💬 Pesan Sekarang via WhatsApp
+</button>
+
+<p class="hint">
+WhatsApp akan terbuka dengan rincian pesanan.
+Periksa lalu tekan Kirim untuk mengirim pesanan ke Toko Zizan.
+</p>
+
+</section>
+
+</aside>
+</div>
 </main>
 
-<section id="cartPage" class="cart-page" style="display:none;padding:24px 18px 45px">
-<a class="back-link" href="index.html">← Kembali ke Menu</a>
-<div class="heading"><h2>🛒 Keranjang Pesanan</h2><p>Periksa pesanan sebelum checkout.</p></div>
-<section class="panel"><div id="cartPageItems"></div><div class="total"><span>Total Pesanan</span><span id="cartPageTotal">Rp0</span></div><div id="cartPageEmpty" class="empty" style="display:none">Keranjang masih kosong. Silakan kembali ke menu.</div></section>
-<section id="checkoutPanel" class="panel form-panel">
-<h2>📋 Data Pemesan</h2>
-<label for="namaCart">Nama pemesan *</label><input id="namaCart" placeholder="Masukkan nama kamu">
-<label for="tipeCart">Metode pesanan *</label><select id="tipeCart"><option>Ambil sendiri</option><option>Diantar</option></select>
-<label for="alamatCart">Alamat pengantaran</label><textarea id="alamatCart" rows="2" placeholder="Isi alamat jika memilih diantar"></textarea>
-<div class="fields"><div><label for="pedasCart">Level pedas</label><select id="pedasCart"><option>Normal</option><option>Level 1</option><option>Level 2</option><option>Level 3</option><option>Level 4</option><option>Level 5</option></select></div><div><label for="catatanCart">Catatan tambahan</label><input id="catatanCart" placeholder="Contoh: tanpa daun bawang"></div></div>
-<div class="checkout-actions"><a class="continue-btn" href="index.html">＋ Tambah Menu</a><button class="checkout-btn" onclick="sendOrderFromCartPage()">💬 Checkout WhatsApp</button></div>
-</section></section>
+<!-- HALAMAN KERANJANG -->
 
-<footer><strong>Toko Zizan</strong>Terima kasih sudah memilih Toko Zizan ❤️</footer>
+<section id="cartPage" class="cart-page"
+style="display:none;padding:24px 18px 45px">
+
+<a class="back-link" href="index.html">← Kembali ke Menu</a>
+
+<div class="heading">
+<h2>🛒 Keranjang Pesanan</h2>
+<p>Periksa pesanan sebelum checkout.</p>
+</div>
+
+<section class="panel">
+
+<div id="cartPageItems"></div>
+
+<div class="summary">
+
+<div class="summary-row">
+<span>Subtotal</span>
+<b id="cartPageSubtotal">Rp0</b>
+</div>
+
+<div class="summary-row shipping">
+<span>Ongkir</span>
+<b id="cartPageShipping">Rp0</b>
+</div>
+
+<div class="total">
+<span>Total Pesanan</span>
+<span id="cartPageTotal">Rp0</span>
+</div>
+
+</div>
+
+<div id="cartPageEmpty" class="empty" style="display:none">
+Keranjang masih kosong. Silakan kembali ke menu.
+</div>
+
+</section>
+
+<section id="checkoutPanel" class="panel form-panel">
+
+<h2>📋 Data Pemesan</h2>
+
+<label for="namaCart">Nama pemesan *</label>
+<input id="namaCart" placeholder="Masukkan nama kamu">
+
+<label for="tipeCart">Metode pesanan *</label>
+
+<select id="tipeCart">
+<option value="Ambil sendiri">Ambil sendiri</option>
+<option value="Diantar">Diantar (+ Rp2.000)</option>
+</select>
+
+<label for="alamatCart">Alamat pengantaran</label>
+
+<textarea id="alamatCart" rows="2"
+placeholder="Isi alamat jika memilih diantar"></textarea>
+
+<div class="fields">
+
+<div>
+<label for="pedasCart">Level pedas</label>
+
+<select id="pedasCart">
+<option>Normal</option>
+<option>Level 1</option>
+<option>Level 2</option>
+<option>Level 3</option>
+<option>Level 4</option>
+<option>Level 5</option>
+</select>
+</div>
+
+<div>
+<label for="catatanCart">Catatan tambahan</label>
+<input id="catatanCart" placeholder="Contoh: tanpa daun bawang">
+</div>
+
+</div>
+
+<div class="checkout-actions">
+
+<a class="continue-btn" href="index.html">
+＋ Tambah Menu
+</a>
+
+<button class="checkout-btn" onclick="sendOrderFromCartPage()">
+💬 Checkout WhatsApp
+</button>
+
+</div>
+
+</section>
+
+</section>
+
+<footer>
+<strong>Toko Zizan</strong>
+Terima kasih sudah memilih Toko Zizan ❤️
+</footer>
+
 <script>
-const WHATSAPP="6281214884285";
-const products=[
+
+// NOMOR WHATSAPP TOKO
+const WHATSAPP = "6281214884285";
+
+// ONGKIR OTOMATIS
+const ONGKIR = 2000;
+
+// DATA MENU
+const products = [
+
 {id:1,name:"Mie Goreng Original",price:8000,desc:"Mie dan sayur.",photo:"mie-original.jpg",category:"Mie"},
+
 {id:2,name:"Mie Goreng Spesial",price:12000,desc:"Mie goreng+telur+sosis+baso.",photo:"mie-spesial.jpg",category:"Mie"},
+
 {id:3,name:"Mie Goreng Level Pedas",price:10000,desc:"Mie+telor.",photo:"mie-pedas.jpg",category:"Mie"},
+
 {id:4,name:"Mie Goreng Nyemek",price:8000,desc:"Mie+sayur+telor.",photo:"mie-nyemek.jpg",category:"Mie"},
+
 {id:5,name:"Mie Kuah",price:5000,desc:"Mie+sayur+telor.",photo:"mie-kuah.jpg",category:"Mie"},
-{id:6,name:"Es Macha Susu",price:6000,desc:" Macha dan susu.",photo:"images4.jpg",category:"Minuman"},
+
+{id:6,name:"Es Macha Susu",price:6000,desc:"Macha dan susu.",photo:"images4.jpg",category:"Minuman"},
+
 {id:7,name:"Es Teh Botol",price:6000,desc:"Teh Botol segar dengan es batu.",photo:"images1.jpg",category:"Minuman"},
+
 {id:8,name:"Es Nutrissari",price:3000,desc:"Minuman jeruk segar, manis dan menyegarkan.",photo:"images2.jpg",category:"Minuman"},
-{id:9,name:"Es Teh Pucuk",price:5000,desc:"teh pucuk d3ngan es batu.",photo:"images3.jpg",category:"Minuman"},
-{id:15,name:"Le mineral",price:3000,desc:" Air putih.",photo:"images5.jpg",category:"Minuman"},
-{id:16,name:" Teds ",price:2000,desc:" Air putih.",photo:"images6.jpg",category:"Minuman"},
+
+{id:9,name:"Es Teh Pucuk",price:5000,desc:"Teh pucuk dengan es batu.",photo:"images3.jpg",category:"Minuman"},
+
+{id:15,name:"Le mineral",price:3000,desc:"Air putih.",photo:"images5.jpg",category:"Minuman"},
+
+{id:16,name:"Teds",price:2000,desc:"Air putih.",photo:"images6.jpg",category:"Minuman"},
+
 {id:10,name:"Telor",price:3000,desc:"Telor Ceplok Enak.",photo:"telur.jpg",category:"Tambah"},
+
 {id:11,name:"Sosis",price:3000,desc:"Sosis goreng gurih dan nikmat.",photo:"sosis.jpg",category:"Tambah"},
+
 {id:12,name:"Baso",price:3000,desc:"Baso ayam goreng renyah.",photo:"baso.jpg",category:"Tambah"},
-{id:13,name:"Krupuk yeye",price:2000,desc:"krupuk renyah.",photo:"krupuk.jpg",category:"Tambah"},
+
+{id:13,name:"Krupuk yeye",price:2000,desc:"Krupuk renyah.",photo:"krupuk.jpg",category:"Tambah"},
+
 {id:14,name:"Krupuk Gendar",price:2000,desc:"Krupuk Gendar renyah.",photo:"gendar.jpg",category:"Tambah"},
-{id:17,name:"Sambel Rujak",price:10000,desc:" Sambal Rujak Mantap.",photo:"images7.jpg",category:"Tambah"},
-{id:18,name:"Kebab Ayam Suwir",price:5000,desc:" Kebab ayam enak.",photo:"images8.jpg",category:"Tambah"},
-{id:19,name:"Spring Rolls Udang",price:15000,desc:" Spring Rolls Udang enak.",photo:"images9.jpg",category:"Tambah"},
-{id:20,name:"Kebab Ayam Crispy",price:10000,desc:" Kebab bikin Nagih.",photo:"IMG_9584.jpeg",category:"Tambah"},
-{id:21,name:"Kebab Sapi",price:10000,desc:" Kebab Sapi Enak.",photo:"IMG_9585.jpeg",category:"Tambah"},
-{id:22,name:"Bugger Sapi",price:10000,desc:" Bugger Sapi Enak.",photo:"IMG_2259.jpeg",category:"Tambah"}, 
-{id:23,name:"Bugger Ayam",price:10000,desc:" Bugger Ayam Enak.",photo:"IMG_2260.webp",category:"Tambah"}
+
+{id:17,name:"Sambel Rujak",price:10000,desc:"Sambal Rujak Mantap.",photo:"images7.jpg",category:"Tambah"},
+
+{id:18,name:"Kebab Ayam Suwir",price:5000,desc:"Kebab ayam enak.",photo:"images8.jpg",category:"Tambah"},
+
+{id:19,name:"Spring Rolls Udang",price:15000,desc:"Spring Rolls Udang enak.",photo:"images9.jpg",category:"Tambah"},
+
+{id:20,name:"Kebab Ayam Crispy",price:10000,desc:"Kebab bikin Nagih.",photo:"IMG_9584.jpeg",category:"Tambah"},
+
+{id:21,name:"Kebab Sapi",price:10000,desc:"Kebab Sapi Enak.",photo:"IMG_9585.jpeg",category:"Tambah"},
+
+{id:22,name:"Bugger Sapi",price:10000,desc:"Bugger Sapi Enak.",photo:"IMG_2259.jpeg",category:"Tambah"},
+
+{id:23,name:"Bugger Ayam",price:10000,desc:"Bugger Ayam Enak.",photo:"IMG_2260.webp",category:"Tambah"}
+
 ];
-const cart=JSON.parse(localStorage.getItem("zizan_cart")||"{}");
-function saveCart(){localStorage.setItem("zizan_cart",JSON.stringify(cart))}
-function updateTopCount(){const el=document.getElementById("topCount");if(el)el.textContent=Object.values(cart).reduce((s,n)=>s+Number(n||0),0)}
+
+// KERANJANG
+const cart = JSON.parse(localStorage.getItem("zizan_cart") || "{}");
+
+// FORMAT RUPIAH
+const rp = n => new Intl.NumberFormat("id-ID",{
+style:"currency",
+currency:"IDR",
+maximumFractionDigits:0
+}).format(n);
+
+// MENGHITUNG ONGKIR
+function getOngkir(tipe){
+return tipe === "Diantar" ? ONGKIR : 0;
+}
+
+// MENGHITUNG SUBTOTAL
+function getSubtotal(items){
+return items.reduce((s,p)=>s+p.price*cart[p.id],0);
+}
+
+// MENYIMPAN KERANJANG
+function saveCart(){
+localStorage.setItem("zizan_cart",JSON.stringify(cart));
+}
+
+// JUMLAH KERANJANG
+function updateTopCount(){
+
+const count = Object.values(cart).reduce(
+(s,n)=>s+Number(n||0),0
+);
+
+document.getElementById("topCount").textContent=count;
+
+}
+
+// KATEGORI
 let activeCategory="Semua";
-const rp=n=>new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(n);
-function setCategory(category){activeCategory=category;document.querySelectorAll(".category-btn").forEach(btn=>btn.classList.toggle("active",btn.dataset.category===category));renderMenu()}
-function renderMenu(){const shown=activeCategory==="Semua"?products:products.filter(p=>p.category===activeCategory);document.getElementById("menu").innerHTML=shown.map(p=>`<article class="card"><img class="food-photo" src="${p.photo}" alt="Foto ${p.name}" loading="lazy" onerror="this.onerror=null;this.src='images/mie-original.jpg'"><div class="details"><h3>${p.name}</h3><p class="desc">${p.desc}</p><div class="bottom"><span class="price">${rp(p.price)}</span><button class="add" onclick="change(${p.id},1)">＋ Tambah</button></div></div></article>`).join("")} 
-function change(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];saveCart();renderCart();renderCartPage();updateTopCount()}
-function renderCart(){const items=products.filter(p=>cart[p.id]);const el=document.getElementById("cart");el.innerHTML=items.length?items.map(p=>`<div class="line"><div><b>${p.name}</b><small>${rp(p.price)} × ${cart[p.id]}</small></div><div class="qty"><button aria-label="Kurangi ${p.name}" onclick="change(${p.id},-1)">−</button><b>${cart[p.id]}</b><button aria-label="Tambah ${p.name}" onclick="change(${p.id},1)">＋</button></div></div>`).join(""):'<div class="empty">Keranjang masih kosong.<br>Yuk, pilih menu favoritmu!</div>';document.getElementById("total").textContent=rp(items.reduce((s,p)=>s+p.price*cart[p.id],0));document.getElementById("count").textContent=items.reduce((s,p)=>s+cart[p.id],0)}
+
+function setCategory(category){
+
+activeCategory=category;
+
+document.querySelectorAll(".category-btn").forEach(btn=>{
+btn.classList.toggle(
+"active",
+btn.dataset.category===category
+);
+});
+
+renderMenu();
+
+}
+
+// TAMPILKAN MENU
+function renderMenu(){
+
+const shown=activeCategory==="Semua"
+?products
+:products.filter(p=>p.category===activeCategory);
+
+document.getElementById("menu").innerHTML=shown.map(p=>`
+
+<article class="card">
+
+<img class="food-photo"
+src="${p.photo}"
+alt="Foto ${p.name}"
+loading="lazy"
+onerror="this.onerror=null;this.src='images/mie-original.jpg'">
+
+<div class="details">
+
+<h3>${p.name}</h3>
+
+<p class="desc">${p.desc}</p>
+
+<div class="bottom">
+
+<span class="price">${rp(p.price)}</span>
+
+<button class="add" onclick="change(${p.id},1)">
+＋ Tambah
+</button>
+
+</div>
+</div>
+</article>
+
+`).join("");
+
+}
+
+// TAMBAH / KURANG MENU
+function change(id,d){
+
+cart[id]=(cart[id]||0)+d;
+
+if(cart[id]<=0){
+delete cart[id];
+}
+
+saveCart();
+
+renderCart();
+renderCartPage();
+updateTopCount();
+
+}
+
+// TAMPILKAN KERANJANG MENU
+function renderCart(){
+
+const items=products.filter(p=>cart[p.id]);
+
+const el=document.getElementById("cart");
+
+el.innerHTML=items.length
+?items.map(p=>`
+
+<div class="line">
+
+<div>
+<b>${p.name}</b>
+<small>${rp(p.price)} × ${cart[p.id]}</small>
+</div>
+
+<div class="qty">
+
+<button onclick="change(${p.id},-1)">−</button>
+
+<b>${cart[p.id]}</b>
+
+<button onclick="change(${p.id},1)">＋</button>
+
+</div>
+</div>
+
+`).join("")
+:`
+<div class="empty">
+Keranjang masih kosong.<br>
+Yuk, pilih menu favoritmu!
+</div>
+`;
+
+const subtotal=getSubtotal(items);
+
+const tipe=document.getElementById("tipe").value;
+
+const ongkir=getOngkir(tipe);
+
+document.getElementById("subtotal").textContent=rp(subtotal);
+
+document.getElementById("shipping").textContent=rp(ongkir);
+
+document.getElementById("total").textContent=rp(subtotal+ongkir);
+
+document.getElementById("count").textContent=
+items.reduce((s,p)=>s+cart[p.id],0);
+
+}
+
+// TAMPILKAN HALAMAN KERANJANG
 function renderCartPage(){
- const root=document.getElementById("cartPageItems");if(!root)return;
- const items=products.filter(p=>cart[p.id]);
- document.getElementById("cartPageEmpty").style.display=items.length?"none":"block";
- document.getElementById("checkoutPanel").style.display=items.length?"block":"none";
- root.innerHTML=items.map(p=>`<div class="line"><div><b>${p.name}</b><small>${rp(p.price)} × ${cart[p.id]} = ${rp(p.price*cart[p.id])}</small></div><div class="qty"><button onclick="change(${p.id},-1)">−</button><b>${cart[p.id]}</b><button onclick="change(${p.id},1)">＋</button><button onclick="change(${p.id},-${cart[p.id]})" style="background:#d71920;color:white">×</button></div></div>`).join("");
- document.getElementById("cartPageTotal").textContent=rp(items.reduce((s,p)=>s+p.price*cart[p.id],0));
+
+const root=document.getElementById("cartPageItems");
+
+if(!root)return;
+
+const items=products.filter(p=>cart[p.id]);
+
+document.getElementById("cartPageEmpty").style.display=
+items.length?"none":"block";
+
+document.getElementById("checkoutPanel").style.display=
+items.length?"block":"none";
+
+root.innerHTML=items.map(p=>`
+
+<div class="line">
+
+<div>
+
+<b>${p.name}</b>
+
+<small>
+${rp(p.price)} × ${cart[p.id]} = ${rp(p.price*cart[p.id])}
+</small>
+
+</div>
+
+<div class="qty">
+
+<button onclick="change(${p.id},-1)">−</button>
+
+<b>${cart[p.id]}</b>
+
+<button onclick="change(${p.id},1)">＋</button>
+
+<button
+onclick="change(${p.id},-${cart[p.id]})"
+style="background:#d71920;color:white">
+×
+</button>
+
+</div>
+
+</div>
+
+`).join("");
+
+const subtotal=getSubtotal(items);
+
+const tipe=document.getElementById("tipeCart").value;
+
+const ongkir=getOngkir(tipe);
+
+document.getElementById("cartPageSubtotal").textContent=rp(subtotal);
+
+document.getElementById("cartPageShipping").textContent=rp(ongkir);
+
+document.getElementById("cartPageTotal").textContent=
+rp(subtotal+ongkir);
+
 }
-function buildReceiptMessage(items, nama, tipe, alamat, pedas, catatan){
- const total=items.reduce((s,p)=>s+p.price*cart[p.id],0);
- const now=new Date();
- const tanggal=now.toLocaleDateString("id-ID",{day:"2-digit",month:"short",year:"numeric"});
- const jam=now.toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});
- const lines=[
-  "*        STRUK PESANAN*",
-  "*          TOKO ZIZAN*",
-  "━━━━━━━━━━━━━━━━━━━━",
-  `Tanggal : ${tanggal}`,
-  `Waktu   : ${jam}`,
-  `Nama    : ${nama}`,
-  `Metode  : ${tipe}`
- ];
- if(tipe==="Diantar") lines.push(`Alamat  : ${alamat}`);
- lines.push("━━━━━━━━━━━━━━━━━━━━","*DETAIL PESANAN*");
- items.forEach((p,i)=>{
-  lines.push(`${i+1}. ${p.name}`);
-  lines.push(`   ${cart[p.id]} x ${rp(p.price)} = ${rp(p.price*cart[p.id])}`);
- });
- lines.push("━━━━━━━━━━━━━━━━━━━━",`*TOTAL BAYAR: ${rp(total)}*`,"━━━━━━━━━━━━━━━━━━━━",`Level pedas : ${pedas}`);
- if(catatan) lines.push(`Catatan     : ${catatan}`);
- lines.push("","Mohon konfirmasi pesanan saya. Terima kasih 🙏","_Struk ini dibuat dari Menu Digital Toko Zizan._");
- return lines.join("\n");
+
+// MEMBUAT STRUK WHATSAPP
+function buildReceiptMessage(
+items,nama,tipe,alamat,pedas,catatan
+){
+
+const subtotal=getSubtotal(items);
+
+const ongkir=getOngkir(tipe);
+
+const total=subtotal+ongkir;
+
+const now=new Date();
+
+const tanggal=now.toLocaleDateString("id-ID",{
+day:"2-digit",
+month:"short",
+year:"numeric"
+});
+
+const jam=now.toLocaleTimeString("id-ID",{
+hour:"2-digit",
+minute:"2-digit"
+});
+
+const lines=[
+
+"*       STRUK PESANAN*",
+
+"*          TOKO ZIZAN*",
+
+"━━━━━━━━━━━━━━━━━━━━",
+
+`Tanggal : ${tanggal}`,
+
+`Waktu   : ${jam}`,
+
+`Nama    : ${nama}`,
+
+`Metode  : ${tipe}`
+
+];
+
+if(tipe==="Diantar"){
+lines.push(`Alamat  : ${alamat}`);
 }
+
+lines.push(
+"━━━━━━━━━━━━━━━━━━━━",
+"*DETAIL PESANAN*"
+);
+
+items.forEach((p,i)=>{
+
+lines.push(`${i+1}. ${p.name}`);
+
+lines.push(
+`   ${cart[p.id]} x ${rp(p.price)} = ${rp(p.price*cart[p.id])}`
+);
+
+});
+
+lines.push(
+"━━━━━━━━━━━━━━━━━━━━",
+`Subtotal : ${rp(subtotal)}`,
+`Ongkir   : ${rp(ongkir)}`,
+"━━━━━━━━━━━━━━━━━━━━",
+`*TOTAL BAYAR: ${rp(total)}*`,
+"━━━━━━━━━━━━━━━━━━━━",
+`Level pedas : ${pedas}`
+);
+
+if(catatan){
+lines.push(`Catatan : ${catatan}`);
+}
+
+lines.push(
+"",
+"Mohon konfirmasi pesanan saya. Terima kasih 🙏",
+"_Struk ini dibuat dari Menu Digital Toko Zizan._"
+);
+
+return lines.join("\n");
+
+}
+
+// BUKA WHATSAPP
 function openWhatsAppReceipt(message){
- const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message);
- window.open(url,"_blank");
+
+const url="https://wa.me/"+WHATSAPP+
+"?text="+encodeURIComponent(message);
+
+window.open(url,"_blank");
+
 }
+
+// CHECKOUT HALAMAN KERANJANG
 function sendOrderFromCartPage(){
- const items=products.filter(p=>cart[p.id]);
- if(!items.length){alert("Keranjang masih kosong.");return}
- const nama=document.getElementById("namaCart").value.trim();
- if(!nama){alert("Isi nama pemesan terlebih dahulu.");document.getElementById("namaCart").focus();return}
- const tipe=document.getElementById("tipeCart").value;
- const alamat=document.getElementById("alamatCart").value.trim();
- if(tipe==="Diantar"&&!alamat){alert("Isi alamat pengantaran.");document.getElementById("alamatCart").focus();return}
- const catatan=document.getElementById("catatanCart").value.trim();
- const message=buildReceiptMessage(items,nama,tipe,alamat,document.getElementById("pedasCart").value,catatan);
- openWhatsAppReceipt(message);
+
+const items=products.filter(p=>cart[p.id]);
+
+if(!items.length){
+alert("Keranjang masih kosong.");
+return;
 }
+
+const nama=document.getElementById("namaCart").value.trim();
+
+if(!nama){
+alert("Isi nama pemesan terlebih dahulu.");
+document.getElementById("namaCart").focus();
+return;
+}
+
+const tipe=document.getElementById("tipeCart").value;
+
+const alamat=document.getElementById("alamatCart").value.trim();
+
+if(tipe==="Diantar"&&!alamat){
+alert("Isi alamat pengantaran.");
+document.getElementById("alamatCart").focus();
+return;
+}
+
+const catatan=document.getElementById("catatanCart").value.trim();
+
+const message=buildReceiptMessage(
+items,
+nama,
+tipe,
+alamat,
+document.getElementById("pedasCart").value,
+catatan
+);
+
+openWhatsAppReceipt(message);
+
+}
+
+// CHECKOUT HALAMAN MENU
 function sendOrder(){
- const items=products.filter(p=>cart[p.id]);
- if(!items.length){alert("Pilih menu terlebih dahulu.");return}
- const nama=document.getElementById("nama").value.trim();
- if(!nama){alert("Isi nama pemesan terlebih dahulu.");document.getElementById("nama").focus();return}
- const tipe=document.getElementById("tipe").value;
- const alamat=document.getElementById("alamat").value.trim();
- if(tipe==="Diantar"&&!alamat){alert("Isi alamat pengantaran.");document.getElementById("alamat").focus();return}
- const catatan=document.getElementById("catatan").value.trim();
- const message=buildReceiptMessage(items,nama,tipe,alamat,document.getElementById("pedas").value,catatan);
- openWhatsAppReceipt(message);
+
+const items=products.filter(p=>cart[p.id]);
+
+if(!items.length){
+alert("Pilih menu terlebih dahulu.");
+return;
 }
+
+const nama=document.getElementById("nama").value.trim();
+
+if(!nama){
+alert("Isi nama pemesan terlebih dahulu.");
+document.getElementById("nama").focus();
+return;
+}
+
+const tipe=document.getElementById("tipe").value;
+
+const alamat=document.getElementById("alamat").value.trim();
+
+if(tipe==="Diantar"&&!alamat){
+alert("Isi alamat pengantaran.");
+document.getElementById("alamat").focus();
+return;
+}
+
+const catatan=document.getElementById("catatan").value.trim();
+
+const message=buildReceiptMessage(
+items,
+nama,
+tipe,
+alamat,
+document.getElementById("pedas").value,
+catatan
+);
+
+openWhatsAppReceipt(message);
+
+}
+
+// PERUBAHAN METODE PESANAN OTOMATIS
+document.getElementById("tipe").addEventListener("change",()=>{
+renderCart();
+});
+
+document.getElementById("tipeCart").addEventListener("change",()=>{
+renderCartPage();
+});
+
+// INISIALISASI HALAMAN
 function initPage(){
- const isCart=new URLSearchParams(location.search).get("page")==="cart";
- const main=document.querySelector("main.wrap"),cp=document.getElementById("cartPage");
- const aside=document.querySelector("main.wrap .layout > aside");
- const layout=document.querySelector("main.wrap .layout");
- if(isCart){
-   if(main)main.style.display="none";
-   if(cp)cp.style.display="block";
-   const photo=document.querySelector(".hero-photo");if(photo)photo.style.display="none";
-   const p=document.querySelector(".hero p");if(p)p.textContent="Periksa pesanan dan isi data pemesan di halaman keranjang.";
- }else{
-   // Halaman depan hanya menampilkan menu. Keranjang dan data pemesan hanya muncul setelah tombol Keranjang diklik.
-   if(cp)cp.style.display="none";
-   if(aside)aside.style.display="none";
-   if(layout)layout.style.gridTemplateColumns="1fr";
- }
- renderMenu();renderCart();renderCartPage();updateTopCount();
+
+const isCart=
+new URLSearchParams(location.search).get("page")==="cart";
+
+const main=document.querySelector("main.wrap");
+
+const cp=document.getElementById("cartPage");
+
+const aside=document.querySelector("main.wrap .layout > aside");
+
+const layout=document.querySelector("main.wrap .layout");
+
+if(isCart){
+
+if(main)main.style.display="none";
+
+if(cp)cp.style.display="block";
+
+const photo=document.querySelector(".hero-photo");
+
+if(photo)photo.style.display="none";
+
+const p=document.querySelector(".hero p");
+
+if(p)p.textContent=
+"Periksa pesanan dan isi data pemesan di halaman keranjang.";
+
+}else{
+
+if(cp)cp.style.display="none";
+
+if(aside)aside.style.display="none";
+
+if(layout)layout.style.gridTemplateColumns="1fr";
+
 }
+
+renderMenu();
+
+renderCart();
+
+renderCartPage();
+
+updateTopCount();
+
+}
+
 initPage();
+
 </script>
+
 </body>
 </html>
+```
